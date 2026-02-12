@@ -1,0 +1,9 @@
+.banner-heading {
+    margin-bottom: 30px;
+    padding-bottom: 10px !important;
+    font-size: 70px !important;
+    font-weight: 900 !important;
+    background: -webkit-linear-gradient(90deg, #0f67d1, #0ec623);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

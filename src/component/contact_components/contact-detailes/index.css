@@ -1,0 +1,19 @@
+/* Desktop & Laptop */
+.contact-map {
+  width: 100%;
+  height: 100%;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .contact-map {
+    height: 700px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .contact-map {
+    height: 500px;   /* 👈 mobile size increase here */
+  }
+}

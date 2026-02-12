@@ -1,0 +1,23 @@
+.hermon-gradient {
+  background: linear-gradient(90deg, #00adef, #8bc43f);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-com {
+  text-align: end;
+}
+
+@media (max-width: 768px) {
+
+  .footer-mobile-co {
+    padding-top: 20px;
+  }
+
+  .footer-com {
+    text-align: left;
+  }
+
+}
